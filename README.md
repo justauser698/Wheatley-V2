@@ -27,5 +27,3 @@ See `config-exemple.ini` for reference.
 Simply execute the following command from the root folder:
 `python wheatley`
 
-
-WIP
