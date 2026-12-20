@@ -1,6 +1,6 @@
 # Wheatley
 
-A Discord Bot currently in WIP.
+A Discord Bot currently in Beta.
 
 ## Requirements
 
