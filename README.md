@@ -1,12 +1,13 @@
 # Wheatley
 
-A Discord Bot currently in WIP. Features TBA.
+A Discord Bot currently in WIP.
 
 ## Requirements
 
 - [Python](https://www.python.org/downloads/) 3.5.3 or higher
 - [discord.py](https://pypi.org/project/discord.py/) 1.3.2 or higher
 - [configparser](https://pypi.org/project/configparser/)
+- Ollama/Lm studio (https://ollama.com/download or https://lmstudio.ai/download) lm studio has been not tested yet.
 
 ## Configuration
 
@@ -26,6 +27,5 @@ See `config-exemple.ini` for reference.
 Simply execute the following command from the root folder:
 `python wheatley`
 
-## Usage
 
 WIP
